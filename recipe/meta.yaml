@@ -1,5 +1,5 @@
 {% set name = "vesin" %}
-{% set version = "0.6.3" %}
+{% set version = "0.7.0" %}
 
 package:
   name: python-{{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: d3376f4a4af1edc4fb098c548d3e82d371e3dcba23d6a9a0552006238dc04c50
+  sha256: 48898209beade59d793c50d36a54e7d5f6087ee297a64b156b0796aa0ab65f08
 
 build:
   skip: true  # [py<39]
